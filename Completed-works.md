@@ -1,1 +1,7 @@
-Welcome to the SWE-573-ikalayci wiki!
+## Week 01 (CW39)
+
+- **Introduction to Git by watching training videos**  
+  *Duration: 1 hour*
+
+- **GitHub Repository Created**  
+  *Duration: 1 hour*
