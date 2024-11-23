@@ -32,3 +32,11 @@
 
 - **Dockerized my project**  
   *Duration: 5 hours*
+
+## Week 09 (CW47/2024)
+
+- **Created a Project in a kanban board, added milestones and addressed my issues so far in a structured way**  
+  *Duration: 3 hours*
+
+- **Requirements was missing in my Wiki. Created a Requirements link and wrote down refined requirements**  
+  *Duration: 2 hours*
