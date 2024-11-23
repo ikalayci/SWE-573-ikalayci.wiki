@@ -13,3 +13,22 @@
 
 - **Wrote down questions to understand what it is**  
   *Duration: 1 hour*
+
+## Week 07 (CW45/2024)
+
+- **Created a django project for my first demo**  
+  *Duration: 25 hours*
+
+## Week 08 (CW46/2024)
+
+- **Performed first demo in online class**  
+  *Duration: 5 minutes*
+
+- **Shifted SQL Lite3 to PostgreSQL in my project**  
+  *Duration: 6 hours*
+
+- **Installed WSL2 prior to dockerize my project**  
+  *Duration: 2 days*
+
+- **Dockerized my project**  
+  *Duration: 5 hours*
